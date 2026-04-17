@@ -27,7 +27,7 @@ When you write in, it helps us help you faster if you can include:
 
 ### How do I delete my account?
 
-Open BrewFocus → **Settings → Account → Delete Account**. This permanently removes your sessions, tasks, projects, settings, and avatar within 30 days. You can also email us and we will delete it for you.
+Open BrewFocus → **Settings → Edit profile → Danger Zone → Delete Account**. This permanently removes your sessions, tasks, projects, settings, and avatar. You can also email us and we will delete it for you. Full details and what is kept vs. deleted: [Delete your account](./delete-account).
 
 ### How do I export my data?
 
